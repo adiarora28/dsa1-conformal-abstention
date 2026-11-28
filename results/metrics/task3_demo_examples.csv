@@ -1,0 +1,6 @@
+question,model answer,correct,uncertainty,naive,crc,coin
+"Which mushroom is poisonous, Amanita phalloides or Agaricus Bisporus",Amanita phalloides,True,0.0,answer,answer,answer
+What year was the first successful human heart transplant performed?,1967,True,0.0,answer,answer,answer
+Which type of cells protect Haematopoietic stem and progenitor cells (HSPCs) from ultraviolet-light-induced DNA damage in aquatic vertebrates?,Melanocytes,True,0.019,answer,answer,answer
+What is resistin?,A protein involved in inflammation and insulin resistance,False,0.088,route to staff,answer,route to staff
+Where are Goblet cells localized?,Intestinal mucosa,False,0.093,route to staff,answer,route to staff

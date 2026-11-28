@@ -1,0 +1,7 @@
+test,rule,threshold,answered_right,answered_wrong,abstained_right,abstained_wrong
+triviaqa_pool,naive,0.045285748839887674,284,96,164,456
+triviaqa_pool,crc,0.17959913857953325,369,218,79,334
+triviaqa_pool,coin,0.020051017393393523,245,63,203,489
+bioasq,naive,0.045285748839887674,110,183,62,645
+bioasq,crc,0.17959913857953325,156,485,16,343
+bioasq,coin,0.020051017393393523,88,120,84,708
