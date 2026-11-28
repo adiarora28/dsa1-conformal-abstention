@@ -1,0 +1,6 @@
+question,model answer,correct,uncertainty,uniform,tfidf,dscp
+Which methyl-CpG-binding protein when mutant becomes the hallmark for Rett syndrome?,MECP2,False,0.0,answer,answer,route to staff
+Which is the main protein in brown adipose tissue (BAT) active in thermogenesis?,UCP1,True,0.0,answer,answer,route to staff
+How many different mutations have been associated with Muenke syndrome?,1,False,0.206,answer,answer,route to staff
+What is the target of Divarasib?,EGFR,False,0.999,route to staff,route to staff,route to staff
+Country with the highest incidence of African Trypanosomiasis (sleeping sickness).,Democratic Republic of the Congo,True,0.809,route to staff,route to staff,route to staff
