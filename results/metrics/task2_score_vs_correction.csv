@@ -1,0 +1,10 @@
+test_set,change,seeds_compared,seeds_abstaining_after,mean_gap_reduction,p_paired_t
+mix_050,better score (token probability -> u_probe),5,0,0.08967794373842777,0.08896078808835318
+mix_050,TF-IDF weights,3,2,0.019096459648594483,0.12730539561106877
+mix_050,DS-CP weights,0,5,,
+mix_075,better score (token probability -> u_probe),5,0,0.09205760426369888,0.011891305887916299
+mix_075,TF-IDF weights,2,3,0.03182672445931242,0.5309161095298736
+mix_075,DS-CP weights,0,5,,
+mix_100,better score (token probability -> u_probe),5,0,0.09257468410374829,0.03880403198393349
+mix_100,TF-IDF weights,0,5,,
+mix_100,DS-CP weights,0,5,,

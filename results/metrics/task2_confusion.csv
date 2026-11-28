@@ -1,0 +1,4 @@
+method,threshold,answered_right,answered_wrong,abstained_right,abstained_wrong
+uniform,0.3090351216305909,62,53,81,804
+tfidf,0.3601381463783177,67,62,76,795
+dscp,-inf,0,0,143,857
