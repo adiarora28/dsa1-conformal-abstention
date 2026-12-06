@@ -1,0 +1,9 @@
+test_set,change,seeds_answering,mean_gap_reduction,p_paired_t
+mix_075,"Better score: probe, no correction",5,0.0920576042636989,0.011891305887916266
+mix_075,Shift correction: TF-IDF weights,2,0.03182672445931241,0.5309161095298736
+mix_075,Shift correction: DS-CP,0,,
+mix_075,Both: probe + TF-IDF weights,5,0.08755810257403004,0.010576214822948116
+mix_100,"Better score: probe, no correction",5,0.09257468410374829,0.03880403198393348
+mix_100,Shift correction: TF-IDF weights,0,,
+mix_100,Shift correction: DS-CP,0,,
+mix_100,Both: probe + TF-IDF weights,5,0.0712800726000276,0.033245898708415836
