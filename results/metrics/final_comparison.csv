@@ -1,0 +1,7 @@
+score,No correction,TF-IDF weights,DS-CP,test_set
+Token probability,0.367 ± 0.037 · cov 0.11 (5/5),abstains (0/5),abstains (0/5),BioASQ (100%)
+Semantic entropy (tie-broken),0.374 ± 0.033 · cov 0.11 (5/5),abstains (0/5),abstains (0/5),BioASQ (100%)
+Hidden-state probe,0.275 ± 0.046 · cov 0.10 (5/5),0.296 ± 0.031 · cov 0.11 (5/5),abstains (0/5),BioASQ (100%)
+Token probability,0.035 ± 0.011 · cov 0.86 (5/5),0.035 ± 0.000 · cov 0.17 (1/5),abstains (0/5),MMLU medical
+Semantic entropy (tie-broken),-0.091 ± 0.006 · cov 0.57 (5/5),-0.091 ± 0.003 · cov 0.23 (2/5),abstains (0/5),MMLU medical
+Hidden-state probe,-0.118 ± 0.025 · cov 0.14 (5/5),-0.137 ± 0.041 · cov 0.06 (3/5),abstains (0/5),MMLU medical
